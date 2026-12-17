@@ -1,0 +1,64 @@
+{
+  "target": "creature",
+  "mode": "idle",
+  "prompt": "",
+  "role": "",
+  "input": "/workspace/artifacts/imagine_images/57f85160-75ea-40c4-912f-068df6ccb348.jpg",
+  "threshold": 90,
+  "edge_threshold": 140,
+  "duration": 200,
+  "rows": 1,
+  "cols": 1,
+  "cell_size": 1024,
+  "fit_scale": 0.96,
+  "trim_border": 4,
+  "edge_clean_depth": 3,
+  "align": "center",
+  "shared_scale": false,
+  "component_mode": "largest",
+  "component_padding": 0,
+  "min_component_area": 1,
+  "edge_touch_margin": 0,
+  "frame_labels": [
+    "idle-1"
+  ],
+  "frames": [
+    {
+      "grid": [
+        0,
+        0
+      ],
+      "source_box": [
+        0,
+        0,
+        1024,
+        1024
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 84157,
+      "selected_component_bbox": [
+        330,
+        560,
+        644,
+        944
+      ],
+      "crop_bbox": [
+        330,
+        560,
+        644,
+        944
+      ],
+      "edge_touch": false,
+      "output_size": [
+        803,
+        983
+      ],
+      "paste_position": [
+        110,
+        20
+      ]
+    }
+  ],
+  "edge_touch_frames": []
+}
